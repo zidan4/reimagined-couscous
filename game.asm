@@ -1,6 +1,7 @@
 ; Number guessing game for Linux x86-64 (NASM)
 ; Build: nasm -felf64 game.asm -o game.o && ld game.o -o game
 
+
 global _start
 
 section .data
