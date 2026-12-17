@@ -2,7 +2,7 @@
 ; Build: nasm -felf64 game.asm -o game.o && ld game.o -o game
 
 
-global _start
+global _start 
 
 section .data
 	title       db "=== Number Guess ===", 10
